@@ -43,7 +43,7 @@ As a regular person always in a rush, I want to wake up each morning knowing tha
 The launch screen is very simple; it leads to the home page, where you can log in or sign up. Once in, you can go through a series of pages with options on each page (time of day, gender, activities,....) At the end, a screen will appear showing you the clothing items you should wear that day, and also what you should bring in addition.
 #### External services
 * [list which APIs or external services will your app use?]
-I will use Facebook SDK for logging in to the app, and also have the user be able to log in with their Google Account. 
+I will use Facebook SDK for logging in to the app, and also have the user be able to log in with their Google Account. API for getting weather information.
 #### Views, View Controllers, and other Classes
 * Views
   * I will need different views for each page where the user gets to make their preferences.
