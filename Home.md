@@ -22,7 +22,7 @@ Welcome to the MakeSchoolNotes wiki!
 
 #### Objective
 [explain the goal of the app]
-This app picks out your clothes for the day and advises you what to bring based on the weather that day, the time of day, the region of the world you're in and the activities you plan on doing.
+This app picks out your clothes for the day and advises you what to bring based on the weather that day, the time of day, the region of the world you're in and the activities you plan on doing. Can be especially useful for those who travel or move to a new place and have no idea what to bring and wear.
 #### Audience
 [who is this app targeting?]
 The app targets everyone, and it can apply to people of all ages. It is specifically for people who are indecisive and cannot pick out their outfit each day and forget to bring the right things. They use this app when they wake up or if they are about to go out for the night. It is simple to use and takes less than one minute each day!
