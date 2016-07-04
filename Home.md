@@ -44,17 +44,31 @@ The launch screen is very simple; it leads to the home page, where you can log i
 #### External services
 * [list which APIs or external services will your app use?]
 I will use Facebook SDK for logging in to the app, and also have the user be able to log in with their Google Account. API for getting weather information.
+http://openweathermap.org/api
+
+Clothes API : http://www.programmableweb.com/category/fashion/apis?category=20216
+Location Tracking: API
 #### Views, View Controllers, and other Classes
 * Views
   * I will need different views for each page where the user gets to make their preferences.
+1. sign up/log in
+2. options
+a) gender/style(?)
+b) location
+c) activities
+d) time of day? or API
+e) recommended outfit + other stuff
 * View Controllers
   * [list all view controllers you will need]
+preferences view controller
+final selection view controller
+
 * Other Classes
   * [list any other classes you will need]
-
+table view cell
 #### Data models
 * [list all Parse data models your app will need]
-
+parse login
 [Back to top ^](#)
 
 ---
