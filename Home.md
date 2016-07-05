@@ -22,10 +22,10 @@ Welcome to the MakeSchoolNotes wiki!
 
 #### Objective
 [explain the goal of the app]
-This app picks out your clothes for the day and advises you what to bring based on the weather that day, the time of day, the region of the world you're in and the activities you plan on doing. Can be especially useful for those who travel or move to a new place and have no idea what to bring and wear.
+This app picks out your clothes for the day and advises you what to bring based on the weather that day, the time of day, the region of the world you're in and the activities you plan on doing. Can be especially useful for those who travel or move to a new place and have no idea what to bring and wear. The app serves as a convenient way for users to simplify their morning routine. 
 #### Audience
 [who is this app targeting?]
-The app targets everyone, and it can apply to people of all ages. It is specifically for people who are indecisive and cannot pick out their outfit each day and forget to bring the right things. They use this app when they wake up or if they are about to go out for the night. It is simple to use and takes less than one minute each day!
+The app targets everyone, and it can apply to people of all ages. It is specifically for people who are indecisive and cannot pick out their outfit each day and forget to bring the right things. They use this app when they wake up or if they are about to go out for the night. It is simple to use and takes less than one minute each day! 
 
 #### Experience
 [how will your users interact with this app?]
@@ -56,7 +56,7 @@ Location Tracking: API
 a) gender/style(?)
 b) location
 c) activities
-d) time of day? or API
+d) time of day? or can use NSDate?
 e) recommended outfit + other stuff
 * View Controllers
   * [list all view controllers you will need]
@@ -65,7 +65,7 @@ final selection view controller
 
 * Other Classes
   * [list any other classes you will need]
-table view cell
+table view cell: view recommended outfit
 #### Data models
 * [list all Parse data models your app will need]
 parse login
