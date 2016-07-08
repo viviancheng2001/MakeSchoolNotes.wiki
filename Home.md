@@ -87,7 +87,7 @@ Wireframing some pages (Ninjamock?), listing all the features and getting a big 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-Making only the main features.(Start working on each page where user has to make selections). Finish a feasible version of the app.
+Making only the main features.(Start working on each page where user has to make selections). Finish a feasible version of the app. Also set up API within application.
 #### Week 3
 * [goals for the week]
 Technical stuff, continuing to make all the pages, especially on the backend. 
