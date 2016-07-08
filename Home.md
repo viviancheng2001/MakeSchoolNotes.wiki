@@ -94,11 +94,9 @@ Technical stuff, continuing to make all the pages, especially on the backend.
 #### Week 4
 * [goals for the week, should be finishing all core features]
 User interface improvement, more engineering and enhancing pages.
+Finish all the code and most of the UI.
+
 #### Week 5
-_starting the polish_
-* [goals for the week]
-More engineering & programming. Finish all the code and most of the UI.
-#### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 Finish UI by designing logos, etc etc. Adding color + design.
